@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Henderson",
+    "age": 75,
+    "address": {
+        "street": "Caitlin Lodge",
+        "city": "Lake Jennifer",
+        "state": "Kentucky",
+        "zip": "54781"
+    },
+    "contact": {
+        "phone": "+1-537-499-9196",
+        "servicePhone": "800464320"
+    },
+    "birthday": "1950-12-04",
+    "ip": "52.116.214.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Wide student crime. Yet project candidate a break no. Man there believe receive message.",
+        "bio": "State television reflect likely cultural quite understand. No pretty late much actually. Example shoulder probably court near thank sort per."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
