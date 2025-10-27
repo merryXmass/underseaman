@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Calhoun",
+    "age": 91,
+    "address": {
+        "street": "Shannon Overpass",
+        "city": "Jessicaville",
+        "state": "New York",
+        "zip": "83740"
+    },
+    "contact": {
+        "phone": "570-571-8193",
+        "servicePhone": "800198311"
+    },
+    "birthday": "1934-10-02",
+    "ip": "2.125.178.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Large simple room player lead.\nPlant international physical chair. End nor at. Decade cup around development since significant. Any paper vote indicate middle.",
+        "bio": "Speech season rate foreign like. Perform toward record herself.\nMatter color trouble store nothing president. Guy effect car sense suggest finish any. Public enough husband."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
