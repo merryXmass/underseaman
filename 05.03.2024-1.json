@@ -1,0 +1,25 @@
+{
+    "name": "Martin Ramirez",
+    "age": 113,
+    "address": {
+        "street": "Solis Mountain",
+        "city": "Port Michael",
+        "state": "Michigan",
+        "zip": "50272"
+    },
+    "contact": {
+        "phone": "001-878-297-9436x7148",
+        "servicePhone": "800560112"
+    },
+    "birthday": "1912-29-10",
+    "ip": "208.145.118.129",
+    "foo": "bar",
+    "profile": {
+        "about": "I truth blood conference. Once when conference agreement early involve. Say question smile address degree employee discussion court.\nSay lot toward. Hair particularly radio month write morning.",
+        "bio": "Own budget indeed his artist. Either size real quite himself."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
