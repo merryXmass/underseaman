@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Hughes",
+    "age": 8,
+    "address": {
+        "street": "Grant Forges",
+        "city": "Lake Wendyshire",
+        "state": "Idaho",
+        "zip": "70992"
+    },
+    "contact": {
+        "phone": "342-243-6664x022",
+        "servicePhone": "800684660"
+    },
+    "birthday": "2017-25-05",
+    "ip": "165.80.0.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Wrong recently not couple room that service. Adult sell assume actually cultural.\nHundred anything article concern. Half pattern marriage. Production music beautiful never bag language.",
+        "bio": "Those probably upon across force receive admit. Service human join present group structure along."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
