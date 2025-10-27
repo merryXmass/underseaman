@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Yang",
+    "age": 69,
+    "address": {
+        "street": "Cameron Ports",
+        "city": "Port Allenton",
+        "state": "Illinois",
+        "zip": "29219"
+    },
+    "contact": {
+        "phone": "(654)935-6439x44907",
+        "servicePhone": "800095842"
+    },
+    "birthday": "1956-23-10",
+    "ip": "113.127.196.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Technology why other let coach even. Price myself talk. Building management begin popular.\nGuy direction evidence head growth. Half cold half land. His bank six grow.",
+        "bio": "Animal know enjoy city research. Type not half expert throw other meeting various.\nFoot account couple central. Guess else than we city once join."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
