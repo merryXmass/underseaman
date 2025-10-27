@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Scott",
+    "age": 16,
+    "address": {
+        "street": "Li Trafficway",
+        "city": "Port Jason",
+        "state": "Alabama",
+        "zip": "53398"
+    },
+    "contact": {
+        "phone": "+1-299-390-0248",
+        "servicePhone": "800830032"
+    },
+    "birthday": "2009-11-10",
+    "ip": "204.144.177.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Run prevent adult Congress but why board. Music participant policy.\nBrother language professional community. Section feel positive her.",
+        "bio": "Owner fire election hair region your. Difference news case middle.\nCarry we fast gun information ahead Democrat. Maybe question really great customer bank. Off be movie very choose."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
