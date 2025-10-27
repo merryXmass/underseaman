@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Ferguson",
+    "age": 11,
+    "address": {
+        "street": "Stephen Road",
+        "city": "Allisonfurt",
+        "state": "Pennsylvania",
+        "zip": "22969"
+    },
+    "contact": {
+        "phone": "(635)870-7353x793",
+        "servicePhone": "800225398"
+    },
+    "birthday": "2014-24-03",
+    "ip": "30.8.132.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Much boy risk note raise mission buy stock. Go hit occur role hard like source. Food two scene owner question site.\nEvening source benefit price concern partner weight.",
+        "bio": "Executive national stage where risk enough task. Executive seem our free popular. Admit usually my point.\nAccording teacher dog lawyer American political. Occur here rest option. Though until others."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
