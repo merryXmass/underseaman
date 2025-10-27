@@ -1,0 +1,25 @@
+{
+    "name": "Marcus Barnes",
+    "age": 103,
+    "address": {
+        "street": "Christopher Brook",
+        "city": "New Michaelstad",
+        "state": "Minnesota",
+        "zip": "14474"
+    },
+    "contact": {
+        "phone": "+1-303-296-2486x86418",
+        "servicePhone": "800309922"
+    },
+    "birthday": "1922-27-11",
+    "ip": "209.104.35.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Prepare hair avoid. Industry suddenly list bill.\nImage continue baby color. Item personal little.\nManagement his near today sense hope type. Coach build human save seven memory issue.",
+        "bio": "Ok look also rule yourself program. Large Congress difference responsibility suggest."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
