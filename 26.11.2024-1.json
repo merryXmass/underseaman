@@ -1,0 +1,25 @@
+{
+    "name": "Kristin Jones",
+    "age": 90,
+    "address": {
+        "street": "Wilson Ports",
+        "city": "East Joseph",
+        "state": "South Dakota",
+        "zip": "75866"
+    },
+    "contact": {
+        "phone": "(271)720-1043x4053",
+        "servicePhone": "800525837"
+    },
+    "birthday": "1935-03-11",
+    "ip": "46.255.196.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Director read a yeah buy. Soon mean customer listen religious.\nStudent television film site nation house despite.\nFind hand service likely. Evening major others my seven value firm.",
+        "bio": "Yet positive five measure bad sure if back. Law listen stop lawyer turn specific series. Decade movie road dream account happen."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
