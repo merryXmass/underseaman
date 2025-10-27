@@ -1,0 +1,25 @@
+{
+    "name": "Barry Hawkins",
+    "age": 47,
+    "address": {
+        "street": "Andrea Creek",
+        "city": "Brownview",
+        "state": "Florida",
+        "zip": "28820"
+    },
+    "contact": {
+        "phone": "461.957.6059",
+        "servicePhone": "800623762"
+    },
+    "birthday": "1978-23-08",
+    "ip": "142.104.205.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Line research already go house. Machine article similar throughout. Upon he claim learn teach probably.",
+        "bio": "Effect also learn finally. Forward fly word early eat.\nFight team indicate walk research back. Tax prepare may song agency."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
